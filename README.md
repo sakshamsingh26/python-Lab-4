@@ -1,48 +1,36 @@
-# Lab 4 - Question 1: NumPy Array Analyzer
+Python Lab 4
+This repository contains solutions for Lab 4 Python programming assignments.
 
-## Sample Input & Output Pairs
+Question 1: FPL19 - NumPy Array Analyzer
+Creates a NumPy array from integer input.
+Displays maximum, minimum and mean.
+Uses slicing to display elements at odd indices.
+Adds 5 to every element using vectorized operations.
+Displays mean up to two decimal places.
+Run:
+python numpy_analyzer.py
 
-### Sample 1: Positive Integers
-**Input:**
-```text
-6
-10 20 30 40 50 60
-```
-**Output:**
-```text
-Maximum: 60
-Minimum: 10
-Mean: 35.00
-Elements at indices 1, 3, 5, ...: [20 40 60]
-Array after adding 5: [15 25 35 45 55 65]
-```
+Question 2: FPL20 - Pandas Filtering and Sorting
+Stores student records in a Pandas DataFrame.
+Filters students based on marks and attendance.
+Sorts eligible students by marks in descending order.
+Sorts students alphabetically when marks are equal.
+Displays eligible student count.
+Run:
+python pandas_filter.py
 
-### Sample 2: Negative Numbers and Zero
-**Input:**
-```text
-5
--10 0 5 -20 15
-```
-**Output:**
-```text
-Maximum: 15
-Minimum: -20
-Mean: -2.00
-Elements at indices 1, 3, 5, ...: [  0 -20]
-Array after adding 5: [ -5   5  10 -15  20]
-```
+Requirements:-
+-Python 3
+-NumPy
+-Pandas
+-Git and GitHub 
 
-### Sample 3: Two Elements
-**Input:**
-```text
-2
-7 12
-```
-**Output:**
-```text
-Maximum: 12
-Minimum: 7
-Mean: 9.50
-Elements at indices 1, 3, 5, ...: [12]
-Array after adding 5: [12 17]
-```
+Project Structure
+Python_Lab4/
+
+numpy_analyzer.py
+pandas_filter.py
+sample_outputs/
+numpy_samples.txt
+pandas_samples.txt
+README.md
