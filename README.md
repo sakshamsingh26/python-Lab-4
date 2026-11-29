@@ -1,4 +1,5 @@
 Python Lab 4
+
 This repository contains solutions for Lab 4 Python programming assignments.
 
 Question 1: FPL19 - NumPy Array Analyzer
@@ -8,6 +9,7 @@ Uses slicing to display elements at odd indices.
 Adds 5 to every element using vectorized operations.
 Displays mean up to two decimal places.
 Run:
+bash
 python numpy_analyzer.py
 
 Question 2: FPL20 - Pandas Filtering and Sorting
@@ -17,20 +19,22 @@ Sorts eligible students by marks in descending order.
 Sorts students alphabetically when marks are equal.
 Displays eligible student count.
 Run:
+bash
 python pandas_filter.py
 
-Requirements:-
--Python 3
--NumPy
--Pandas
--Git and GitHub 
-
+Requirements
+Python 3
+NumPy
+Pandas
 Project Structure
+text
 Python_Lab4/
-
-numpy_analyzer.py
-pandas_filter.py
-sample_outputs/
-numpy_samples.txt
-pandas_samples.txt
+│
+├── numpy_analyzer.py
+├── pandas_filter.py
+├── sample_outputs/
+│   ├── numpy_samples.txt
+│   └── pandas_samples.txt
+│
+└── README.md
 README.md
