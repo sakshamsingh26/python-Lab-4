@@ -1,0 +1,54 @@
+
+FPL20: Pandas Filtering and Sorting
+====================================
+
+TEST CASE 1: Eligible Students
+
+Input:
+5
+Ayush 85 90
+Rahul 55 80
+Aman 75 80
+Priya 92 95
+Neha 60 75
+
+Output:
+ Name  Marks  Attendance
+Priya     92        95.0
+Ayush     85        90.0
+ Aman     75        80.0
+ Neha     60        75.0
+Total Eligible Students: 4
+
+
+TEST CASE 2: No Eligible Students
+
+Input:
+3
+Rahul 45 60
+Aman 55 90
+Priya 80 70
+
+Output:
+No Eligible Students
+Total Eligible Students: 0
+
+
+TEST CASE 3: Tied Marks
+
+Input:
+5
+Rahul 80 90
+Aman 80 85
+Priya 90 95
+Neha 80 90
+Karan 70 80
+
+Output:
+ Name  Marks  Attendance
+Priya     90        95.0
+ Aman     80        85.0
+ Neha     80        90.0
+Rahul     80        90.0
+Karan     70        80.0
+Total Eligible Students: 5
