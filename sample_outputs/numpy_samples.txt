@@ -1,0 +1,41 @@
+FPL19: NumPy Array Analyzer
+===========================
+
+TEST CASE 1
+
+Input:
+5
+10 20 30 40 50
+
+Output:
+Maximum: 50
+Minimum: 10
+Mean: 30.00
+Elements at indices 1, 3, 5, ...: [20 40]
+Array after adding 5: [15 25 35 45 55]
+
+TEST CASE 2 (Negative Numbers and Zero)
+
+Input:
+6
+-8 0 12 -3 7 -2
+
+output:
+Maximum: 12
+Minimum: -8
+Mean: 1.00
+Elements at indices 1, 3, 5, ...: [ 0 -3 -2]
+Array after adding 5: [-3  5 17  2 12  3]
+
+TEST CASE  3 (Boundary Size of 2 with Negative Number)
+
+Input:
+2
+-5 4
+
+output:
+Maximum: 4
+Minimum: -5
+Mean: -0.50
+Elements at indices 1, 3, 5, ...: [4]
+Array after adding 5: [0 9]
